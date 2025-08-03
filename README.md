@@ -4,6 +4,8 @@
   <img src=".github/preview.png" alt="GitHub Search Preview" width="300" />
 </div>
 
+## About
+
 A React Native app built with Expo that allows users to search and browse GitHub repositories by username. Built using the MVVM (Model-View-ViewModel) architecture pattern.
 
 ## Features
