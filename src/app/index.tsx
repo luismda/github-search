@@ -1,18 +1,8 @@
-import { StyleSheet, Text, View } from 'react-native'
+import { useHomeModel } from '@/view-models/home/home.model'
+import { HomeView } from '@/view-models/home/home.view'
 
 export default function Home() {
-  return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-    </View>
-  )
-}
+  const props = useHomeModel()
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-})
+  return <HomeView {...props} />
+}
